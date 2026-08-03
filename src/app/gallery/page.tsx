@@ -2,6 +2,7 @@
 
 import { Suspense, useMemo, useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { SectionHeading } from "@/components/layout/section-heading";
@@ -74,12 +75,12 @@ function GalleryContent() {
             Moments from MLES classes, cultural celebrations and community events across Singapore.
           </p>
           <div className="mt-5">
-            <a
+            <Link
               href="/events/photos"
               className="inline-flex h-11 items-center rounded-xl bg-mles-gold px-5 text-sm font-semibold text-white shadow-soft hover:bg-mles-gold-dark"
             >
               Recent event photos
-            </a>
+            </Link>
           </div>
         </div>
       </section>
