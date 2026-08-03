@@ -1,0 +1,54 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About MLES",
+    "classes": "Malayalam Classes",
+    "locations": "Class Locations",
+    "events": "Events",
+    "news": "News",
+    "resources": "Learning Resources",
+    "gallery": "Gallery",
+    "membership": "Membership",
+    "volunteer": "Volunteer",
+    "contact": "Contact",
+    "register": "Register Now",
+    "portal": "Portal",
+    "search": "Search"
+  },
+  "home": {
+    "upcomingClasses": "Upcoming Malayalam Language Classes",
+    "upcomingEvents": "Upcoming Events",
+    "schedule": "Class and Event Schedule",
+    "latestNews": "Latest News and Developments",
+    "whyLearn": "Why Learn Malayalam",
+    "courseCategories": "Course Categories",
+    "achievements": "Student Achievements",
+    "resources": "Learning Resources",
+    "gallery": "Photo Gallery",
+    "testimonials": "What Families Say",
+    "volunteer": "Volunteer With Us",
+    "newsletter": "Stay Connected",
+    "contact": "Contact MLES",
+    "viewAllClasses": "View All Classes",
+    "viewAllEvents": "View All Events",
+    "quickActions": "Quick Actions"
+  },
+  "common": {
+    "learnMore": "Learn More",
+    "readMore": "Read More",
+    "viewDetails": "View Details",
+    "register": "Register Now",
+    "loading": "Loading...",
+    "noResults": "No results found.",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "back": "Back",
+    "searchPlaceholder": "Search classes, events, news..."
+  },
+  "footer": {
+    "tagline": "Learn Malayalam. Stay Connected to Your Roots.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "rights": "All rights reserved."
+  }
+}
